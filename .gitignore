@@ -1,0 +1,12 @@
+# Node dependencies
+node_modules
+dist
+
+# Environment files
+.env
+
+# Editor settings
+.vscode
+
+# OS files
+.DS_Store
